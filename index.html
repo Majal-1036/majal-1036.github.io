@@ -3,152 +3,220 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Arslan Majal is a machine learning researcher working on robust estimation, Bayesian inference, and uncertainty-aware learning.">
-  <title>Arslan Majal | Machine Learning Researcher</title>
-  <link rel="stylesheet" href="assets/css/styles.css">
-  <script src="assets/js/main.js" defer></script>
+  <meta name="description" content="Research interests, publications, and current projects of Arslan Majal in robust Bayesian estimation and machine learning.">
+  <title>Arslan Majal | Research</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #fdfcf9;
+      --ink: #242b2a;
+      --muted: #505956;
+      --link: #245d50;
+      --rule: #d4d9d2;
+      --serif: "STIX Two Text", Georgia, "Times New Roman", serif;
+      --sans: "Source Sans 3", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 2rem; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.6 var(--sans); }
+    a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: .22em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 2px solid var(--link); outline-offset: 4px; }
+    .skip { position: absolute; left: 1rem; top: -5rem; background: var(--paper); }
+    .skip:focus { top: 1rem; }
+    .page { width: min(100% - 4rem, 65rem); margin: 4.25rem auto 5rem; }
+    header { border-top: 3px solid var(--ink); padding: 2rem 0 1.75rem; }
+    h1, h2, .title, .intro { font-family: var(--serif); font-weight: 400; }
+    h1 { margin: 0; font-size: clamp(3.15rem, 7vw, 5.15rem); line-height: 1.07; letter-spacing: -.055em; }
+    .role { margin: .5rem 0 0; color: var(--muted); }
+    .masthead { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; }
+    .contact, .links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .35rem 1.1rem; }
+    .contact { font-size: .94rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 2rem; border-block: 1px solid var(--rule); padding: .7rem 0; }
+    nav a { color: var(--ink); font-size: .95rem; text-decoration: none; }
+    nav a:hover, nav a:focus-visible { text-decoration: underline; }
+    section { display: grid; grid-template-columns: 13.75rem minmax(0, 1fr); gap: 2rem; padding: 2.2rem 0 2.5rem; border-bottom: 1px solid var(--rule); }
+    h2 { font-size: 1.65rem; line-height: 1.16; letter-spacing: -.035em; margin: 0; }
+    .intro { font-size: clamp(1.3rem, 2.1vw, 1.6rem); line-height: 1.43; margin: -.15rem 0 0; }
+    .group > h3 { font-size: .88rem; line-height: 1.5; letter-spacing: .065em; text-transform: uppercase; color: var(--link); margin: 0 0 1rem; font-weight: 650; }
+    .group + .group { margin-top: 2.3rem; }
+    .entry { padding-left: 3.75rem; position: relative; }
+    .entry + .entry, .project + .project { margin-top: 1.5rem; }
+    .year { position: absolute; left: 0; top: .16rem; font: .9rem/1.5 var(--sans); color: var(--muted); font-variant-numeric: tabular-nums; }
+    .title { font-size: 1.32rem; line-height: 1.28; margin: 0; letter-spacing: -.012em; }
+    .authors, .venue, .links { font-size: .94rem; line-height: 1.5; margin: .2rem 0 0; }
+    .authors strong { font-weight: 650; }
+    .venue { color: var(--muted); }
+    .links { margin-top: .3rem; }
+    .project p { margin: .35rem 0 0; }
+    @media (max-width: 52rem) {
+      .page { margin-top: 2rem; }
+      section { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+      .masthead { display: block; }
+      .contact { margin-top: .8rem; }
+    }
+    @media (max-width: 36rem) {
+      .page { width: calc(100% - 2.5rem); margin: 1.3rem auto 3rem; }
+      header { padding: 1.5rem 0; }
+      nav { gap: .45rem 1.1rem; }
+      section { padding: 1.7rem 0 2rem; }
+      .entry { padding: 0; }
+      .year { display: block; position: static; margin-bottom: .2rem; }
+    }
+    @media print {
+      body { color: black; background: white; }
+      .page { width: 100%; margin: 0; }
+      header, section { padding: 1rem 0; }
+      nav, .skip { display: none; }
+      section { display: block; }
+      h2 { margin-bottom: 1rem; }
+      h2, h3 { break-after: avoid; }
+      .entry, .project { break-inside: avoid; }
+    }
+  </style>
 </head>
-<body data-page="home">
-  <a class="skip-link" href="#main-content">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav container" aria-label="Primary navigation">
-      <a class="brand" href="index.html" aria-label="Arslan Majal home">AM<span>.</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open navigation menu"><span></span><span></span><span></span></button>
-      <div class="nav-panel" id="nav-panel">
-        <div class="nav-links">
-          <a href="index.html" data-page-link="home">Home</a>
-          <a href="research.html" data-page-link="research">Research</a>
-          <a href="publications.html" data-page-link="publications">Publications</a>
-          <a href="projects.html" data-page-link="projects">Projects</a>
-          <a href="teaching.html" data-page-link="teaching">Teaching</a>
-          <a href="assets/files/Arslan_Majal_CV.pdf" target="_blank" rel="noopener">CV</a>
-        </div>
-        <div class="social-links" aria-label="Professional profiles">
-          <a class="social-link" href="https://www.linkedin.com/in/arslan-majal-06828b2b1" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
-          <a class="social-link" href="https://github.com/Majal-1036" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
-          <a class="social-link" href="https://scholar.google.com/citations?hl=en&amp;user=iQ3lR7IAAAAJ" target="_blank" rel="noopener" aria-label="Google Scholar">GS</a>
-          <a class="social-link" href="mailto:majal.wisc@gmail.com" aria-label="Email Arslan Majal">@</a>
-        </div>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main-content">
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="portrait-shell">
-          <img src="assets/images/profile.jpg" alt="Portrait of Arslan Majal" width="778" height="1000">
-        </div>
-        <div class="hero-copy">
-          <p class="eyebrow">Bronx, New York</p>
+<body>
+  <a href="#main" class="skip">Skip to research</a>
+  <div class="page">
+    <header>
+      <div class="masthead">
+        <div>
           <h1>Arslan Majal</h1>
-          <p class="hero-headline">Machine Learning Researcher | Robust Estimation and Uncertainty-Aware Learning</p>
-          <p class="hero-role">Research Engineer at Zunitech LLC</p>
-          <div class="badge-row">
-            <span class="badge">U.S. Work Authorization: STEM OPT through July 2028 — No Current Sponsorship Required</span>
-          </div>
-          <p>I am a Research Engineer at Zunitech LLC with an M.S. in Mechanical Engineering from the University of Wisconsin–Madison and a B.S. in Computer Engineering from the University of Engineering and Technology, Lahore. My research lies at the intersection of probabilistic machine learning, robust Bayesian estimation, and uncertainty-aware learning. I develop reliable estimation and learning methods for systems affected by outliers, noisy measurements, and imperfect data, with applications in robotics, perception, localization, and sensor fusion. My graduate research also explored extreme-value-theory-based error bounds for neural-network perception in robust vision-based control.</p>
-          <div class="button-row">
-            <a class="button" href="research.html">Explore my research <span aria-hidden="true">→</span></a>
-            <a class="button secondary" href="assets/files/Arslan_Majal_CV.pdf" target="_blank" rel="noopener">View CV</a>
-          </div>
+          <p class="role">Independent researcher · M.S. in Mechanical Engineering, UW–Madison</p>
+        </div>
+        <div class="contact">
+          <a href="mailto:majal@wisc.edu">Email</a>
+          <a href="https://scholar.google.com/citations?user=iQ3lR7IAAAAJ&amp;hl=en">Google Scholar</a>
         </div>
       </div>
-    </section>
+    </header>
 
-    <div class="container feature-strip" aria-label="Academic profile highlights">
-      <div class="feature-item"><strong>M.S. Mechanical Engineering</strong><span>University of Wisconsin–Madison</span></div>
-      <div class="feature-item"><strong>B.S. Computer Engineering</strong><span>UET Lahore · Gold Medalist</span></div>
-      <div class="feature-item"><strong>Research Focus</strong><span>Robust ML · Bayesian estimation · uncertainty</span></div>
-    </div>
+    <nav aria-label="Page sections">
+      <a href="#interests">Research interests</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Current projects</a>
+    </nav>
 
-    <section class="section alt">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Experience</p>
-          <h2>Research and professional experience</h2>
-          <p>Developing reliable learning and estimation methods for noisy, uncertain, and outlier-corrupted data.</p>
-        </div>
-        <div class="grid-3">
-          <article class="card timeline-card">
-            <h3>Research Engineer</h3>
-            <p class="role-meta">Zunitech LLC · July 2026 – Present</p>
-            <p>Conduct research and development in robust machine learning, Bayesian state estimation, and uncertainty-aware inference. Develop and evaluate Python and MATLAB algorithms for detecting and mitigating corrupted measurements, with applications in robotics, GNSS reliability, image processing, and sensor-based systems.</p>
-          </article>
-          <article class="card timeline-card">
-            <h3>Graduate Researcher</h3>
-            <p class="role-meta">ARC Lab, UW–Madison · September 2023 – May 2025</p>
-            <p>Applied Extreme Value Theory to quantify local perception errors for learning-based and model-based vision systems, supporting the analysis of robust vision-based control near nominal trajectories.</p>
-          </article>
-          <article class="card timeline-card">
-            <h3>Research Assistant / Graduate Researcher</h3>
-            <p class="role-meta">SDSA Lab, LUMS · September 2020 – August 2023</p>
-            <p>Developed robust Bayesian filtering and smoothing methods for sensor measurements affected by outliers and bias, and contributed to deep-unfolding methods for multi-degradation image restoration.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+    <main id="main">
+      <section id="interests" aria-labelledby="interests-heading">
+        <h2 id="interests-heading">Research interests</h2>
+        <p class="intro">I study what we can reliably estimate or learn when data are corrupted or incomplete. I use Bayesian inference to reconstruct trajectories from noisy sensor readings, fit models in the presence of outliers, and quantify uncertainty in their predictions.</p>
+      </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="section-heading">
-          <p class="eyebrow">Education</p>
-          <h2>Academic background</h2>
-        </div>
-        <div class="grid-2">
-          <article class="card education-card">
-            <p class="degree">Master of Science · GPA 3.83</p>
-            <h3>Mechanical Engineering</h3>
-            <p class="role-meta">University of Wisconsin–Madison · 2023–2025</p>
-            <p class="thesis"><strong>Thesis:</strong> “Quantifying Estimation Errors in Robust Vision-Based Control: An Extreme Value Theory Approach”</p>
-          </article>
-          <article class="card education-card">
-            <p class="degree">Bachelor of Science · GPA 3.83</p>
-            <h3>Computer Engineering</h3>
-            <p class="role-meta">University of Engineering and Technology, Lahore · 2016–2020</p>
-            <p class="thesis"><strong>Thesis:</strong> “Received Signal Strength (RSS)-Based Neural Network for Localization”</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section alt">
-      <div class="container grid-2">
+      <section id="publications" aria-labelledby="publications-heading">
+        <h2 id="publications-heading">Publications</h2>
         <div>
-          <div class="section-heading">
-            <p class="eyebrow">Recognition</p>
-            <h2>Honors and awards</h2>
+          <!-- To add a paper, copy one article into the appropriate group, newest first. -->
+          <div class="group">
+            <h3>Peer-reviewed papers</h3>
+            <article class="entry">
+              <span class="year">2026</span>
+              <h4 class="title">MDIRNET: Multi-Degradation Image Restoration Network via Deep Unfolding</h4>
+              <p class="authors">T. Nadeem, <strong>A. Majal</strong>, M. Tahir, and K. Ali</p>
+              <p class="venue">IEEE Transactions on Instrumentation and Measurement</p>
+              <p class="links">
+                <a href="https://ieeexplore.ieee.org/abstract/document/11732092" aria-label="Paper for MDIRNET: Multi-Degradation Image Restoration Network via Deep Unfolding">Paper</a>
+                <a href="https://arxiv.org/abs/2610.01655" aria-label="arXiv for MDIRNET: Multi-Degradation Image Restoration Network via Deep Unfolding">arXiv</a>
+                <a href="https://github.com/ScholarForge/mdirnet" aria-label="Code for MDIRNET: Multi-Degradation Image Restoration Network via Deep Unfolding">Code</a>
+              </p>
+            </article>
+            <article class="entry">
+              <span class="year">2025</span>
+              <h4 class="title">EMORF-II: Adaptive EM-Based Outlier-Robust Filtering with Correlated Measurement Noise</h4>
+              <p class="authors"><strong>A. Majal</strong>, A. H. Chughtai, and M. Tahir</p>
+              <p class="venue">IEEE International Workshop on Machine Learning for Signal Processing (MLSP)</p>
+              <p class="links">
+                <a href="https://ieeexplore.ieee.org/document/11204236" aria-label="Paper for EMORF-II: Adaptive EM-Based Outlier-Robust Filtering with Correlated Measurement Noise">Paper</a>
+                <a href="https://arxiv.org/abs/2509.07415" aria-label="arXiv for EMORF-II: Adaptive EM-Based Outlier-Robust Filtering with Correlated Measurement Noise">arXiv</a>
+                <a href="https://github.com/chughtaiah/EMORF-II" aria-label="Code for EMORF-II: Adaptive EM-Based Outlier-Robust Filtering with Correlated Measurement Noise">Code</a>
+              </p>
+            </article>
+            <article class="entry">
+              <span class="year">2024</span>
+              <h4 class="title">Outlier-Robust Unscented RTS Smoothing for Independent Sensing Data</h4>
+              <p class="authors"><strong>A. Majal</strong> and A. H. Chughtai</p>
+              <p class="venue">IEEE Sensors Letters, vol. 8, no. 10</p>
+              <p class="links">
+                <a href="https://doi.org/10.1109/LSENS.2024.3460975" aria-label="Paper for Outlier-Robust Unscented RTS Smoothing for Independent Sensing Data">Paper</a>
+              </p>
+            </article>
+            <article class="entry">
+              <span class="year">2022</span>
+              <h4 class="title">Variational-Based Nonlinear Bayesian Filtering with Biased Observations</h4>
+              <p class="authors">A. H. Chughtai, <strong>A. Majal</strong>, M. Tahir, and M. Uppal</p>
+              <p class="venue">IEEE Transactions on Signal Processing, vol. 70, pp. 5295–5307</p>
+              <p class="links">
+                <a href="https://doi.org/10.1109/TSP.2022.3217921" aria-label="Paper for Variational-Based Nonlinear Bayesian Filtering with Biased Observations">Paper</a>
+                <a href="https://arxiv.org/abs/2112.14432" aria-label="arXiv for Variational-Based Nonlinear Bayesian Filtering with Biased Observations">arXiv</a>
+              </p>
+            </article>
           </div>
-          <div class="card award-list">
-            <div class="award"><span class="award-year">2021</span><div><strong>Fulbright Scholarship Selectee</strong><span class="muted">Selected for the Fulbright scholarship award.</span></div></div>
-            <div class="award"><span class="award-year">2020</span><div><strong>Gold Medalist for Best Academic Performance</strong><span class="muted">University of Engineering and Technology, Lahore.</span></div></div>
+          <div class="group">
+            <h3>Manuscripts and preprints</h3>
+            <article class="entry">
+              <span class="year">2026</span>
+              <h4 class="title">Outlier-Robust Variational Bayesian Smoothing with Decoupled Hierarchical Likelihoods</h4>
+              <p class="authors"><strong>A. Majal</strong> and A. H. Chughtai</p>
+              <p class="venue">Under review at IEEE Signal Processing Letters</p>
+              <p class="links">
+                <a href="https://arxiv.org/abs/2611.39887" aria-label="arXiv for Outlier-Robust Variational Bayesian Smoothing with Decoupled Hierarchical Likelihoods">arXiv</a>
+              </p>
+            </article>
+            <article class="entry">
+              <span class="year">2026</span>
+              <h4 class="title">Variational Outlier-Robust Gaussian Process Regression with Generative Modeling</h4>
+              <p class="authors"><strong>A. Majal</strong> and A. H. Chughtai</p>
+              <p class="venue">Submitted to IEEE Signal Processing Letters</p>
+              <p class="links">
+                <a href="https://arxiv.org/abs/2608.16606" aria-label="arXiv for Variational Outlier-Robust Gaussian Process Regression with Generative Modeling">arXiv</a>
+                <a href="https://github.com/chughtaiah/ASOR-GPR" aria-label="Code for Variational Outlier-Robust Gaussian Process Regression with Generative Modeling">Code</a>
+              </p>
+            </article>
+            <article class="entry">
+              <span class="year">2026</span>
+              <h4 class="title">Dictionary-Based Contrastive Learning for Edge-Aware GNSS Interference Detection</h4>
+              <p class="authors"><strong>A. Majal</strong>*, Z. Hussain*, and A. H. Chughtai</p>
+              <p class="venue">Submitted to IEEE VTC 2026 · *Equal contribution</p>
+              <p class="links">
+                <a href="mailto:majal@wisc.edu?subject=GNSS%20interference%20detection%20manuscript" aria-label="Request manuscript for Dictionary-Based Contrastive Learning for Edge-Aware GNSS Interference Detection">Request manuscript</a>
+              </p>
+            </article>
+            <article class="entry">
+              <span class="year">2024</span>
+              <h4 class="title">Trajectory Reconstruction through a Gaussian Adaptive Selective Outlier Rejecting Smoother</h4>
+              <p class="authors"><strong>A. Majal</strong> and A. H. Chughtai</p>
+              <p class="venue">arXiv preprint</p>
+              <p class="links">
+                <a href="https://arxiv.org/abs/2410.20411" aria-label="arXiv for Trajectory Reconstruction through a Gaussian Adaptive Selective Outlier Rejecting Smoother">arXiv</a>
+              </p>
+            </article>
           </div>
         </div>
-        <div>
-          <div class="section-heading">
-            <p class="eyebrow">Research themes</p>
-            <h2>Current directions</h2>
-          </div>
-          <div class="card">
-            <div class="tag-row">
-              <span class="tag">Robust Gaussian processes</span>
-              <span class="tag">Outlier-robust neural networks</span>
-              <span class="tag">Adaptive Bayesian filtering</span>
-              <span class="tag">Heteroscedastic noise</span>
-              <span class="tag">Sensor fusion</span>
-              <span class="tag">Uncertainty quantification</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span data-current-year></span> Arslan Majal</p>
-      <div class="footer-links"><a href="mailto:majal.wisc@gmail.com">Email</a><a href="https://scholar.google.com/citations?hl=en&amp;user=iQ3lR7IAAAAJ" target="_blank" rel="noopener">Google Scholar</a><a href="https://github.com/Majal-1036" target="_blank" rel="noopener">GitHub</a></div>
-    </div>
-  </footer>
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading">Current projects</h2>
+        <div>
+          <!-- To add a project, copy an article and edit its heading and paragraph. -->
+          <article class="project">
+            <h3 class="title">Robust neural network training</h3>
+            <p>I’m developing ASOR-NN to learn how much weight to give each training target. I also use a robust validation score to select regularization when the validation targets themselves contain outliers.</p>
+          </article>
+          <article class="project">
+            <h3 class="title">Robust visual-inertial odometry</h3>
+            <p>I’m adapting variational outlier rejection to the Multi-State Constraint Kalman Filter (MSCKF) to estimate visual measurement noise online and reduce the influence of unreliable feature tracks on pose estimates.</p>
+          </article>
+          <article class="project">
+            <h3 class="title">Learning system dynamics from corrupted measurements</h3>
+            <p>I’m developing EMORF-III to learn process and measurement noise jointly. I’m also exploring whether robust spatiotemporal Gaussian process regression can capture motion that the nominal model misses.</p>
+          </article>
+          <article class="project">
+            <h3 class="title">Scaling and convergence in variational Bayes</h3>
+            <p>In my experiments, larger measurement vectors or training sets sometimes required fewer iterations even as runtime increased. I’m studying how iteration count and cost per iteration change with problem size in filtering and Gaussian process regression.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
 </body>
 </html>
